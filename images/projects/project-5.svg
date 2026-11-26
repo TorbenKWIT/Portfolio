@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ec4899"/><stop offset="1" stop-color="#f43f5e"/></linearGradient></defs>
+  <rect width="800" height="500" fill="url(#g)"/>
+  <rect x="120" y="90" width="560" height="340" rx="16" fill="#fff" fill-opacity="0.15"/>
+  <rect x="120" y="90" width="560" height="40" rx="16" fill="#fff" fill-opacity="0.2"/>
+  <circle cx="148" cy="110" r="7" fill="#fff" fill-opacity="0.6"/><circle cx="172" cy="110" r="7" fill="#fff" fill-opacity="0.6"/><circle cx="196" cy="110" r="7" fill="#fff" fill-opacity="0.6"/>
+  <text x="400" y="295" text-anchor="middle" font-family="system-ui, sans-serif" font-size="44" font-weight="700" fill="#fff">Project 5</text>
+</svg>
