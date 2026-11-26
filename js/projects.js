@@ -40,6 +40,14 @@ const PROJECTS = [
     url: "https://www.spigotmc.org/resources/chatgpt-in-minecraft.107115/",
     tags: ["Spigot Plugin", "Java", "ChatGPT"],
   },
+  { 
+    title: "Portfolio Site",
+    description:
+      "This portfolio site that hosts my projects and information about my previous work experience",
+    image: "images/projects/project-4.svg",
+    url: "https://torben.cv",
+    tags: ["HTML", "CSS", "JS", "Web Hosting"],
+  },
 ];
 
 /* ---------- Rendering (no need to edit below) ---------- */
