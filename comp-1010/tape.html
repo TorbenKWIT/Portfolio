@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Magnetic Tape</title>
+        <link rel="stylesheet" href="master.css">
+    </head>
+    <body>
+        <header>
+            <h1>Magnetic Tape</h1>
+            <p class="authors"><strong>Project by: Torben Krahnstoever and Ava Williams</strong></p>
+        </header>
+        <nav>
+            <a class="button" href="index.html">Home</a>
+            <a class="button" href="solid-state.html">Solid State</a>
+            <a class="button" href="hard-drive-disk.html">Hard Disk Drive</a>
+            <a class="button" href="optical.html">Optical</a>
+            <a class="button active" href="tape.html" aria-current="page">Tape</a>
+            <a class="button" href="floppy.html">Floppy</a>
+        </nav>
+        <main>
+            <!-- Put the image file in the images/ folder with this exact name -->
+            <figure class="medium-image">
+                <img src="images/tape.webp" alt="A magnetic tape cartridge">
+                <figcaption>Magnetic tape cartridge</figcaption>
+            </figure>
+            <table class="info-table">
+                <tr>
+                    <th>Use case</th>
+                    <td>Tape (mostly LTO, Linear Tape-Open, these days) is still used a lot in enterprise IT. It’s slow to reach any one file, but it’s very cheap per terabyte, lasts a long time, and draws no power while it sits on a shelf. So, it’s used wherever data has to be kept but is rarely read. It’s best used for long term archiving.</td>
+                </tr>
+                <tr>
+                    <th>Performance</th>
+                    <td> Tape is fast at reading or writing a long stream of data in one go (about 400 MB/s, similar to or faster than a hard drive). It is very slow at finding one specific file, because the machine has to wind through the tape like a cassette. That can take 30 seconds to a minute or more. This is why tape suits data that is rarely accessed. </td>
+                </tr>
+                <tr>
+                    <th>Data Longevity</th>
+                    <td>Tape can last about 30 years or more when stored properly in a cool, dry place, which is far longer than most other storage. It uses no power while sitting on a shelf, and tapes can be stored away from the drive. They should still be checked every few years and eventually copied onto new tapes.</td>
+                </tr>
+                <tr>
+                    <th>How data is stored</th>
+                    <td>Tape is a long, thin ribbon coated with tiny magnetic particles, wound on a reel inside a cartridge. A read/write head passes over the ribbon and magnetizes the particles in one of two directions, which represent the 1s and 0s of digital data. Data is written in long parallel lines along the length of the tape, which is why it must be read in order. </td>
+                </tr>
+                <tr>
+                    <th>Other Information</th>
+                    <td>Tape is still used in enterprise environments for long-term data archiving due to its cost-effectiveness and durability. </td>
+                </tr>
+            </table>
+        </main>
+        <footer>
+            <p>IT Fundamentals Final Project &middot; Torben Krahnstoever and Ava Williams</p>
+        </footer>
+    </body>
+</html>
