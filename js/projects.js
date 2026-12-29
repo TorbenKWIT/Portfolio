@@ -9,6 +9,22 @@
 
 const PROJECTS = [
   {
+    title: "Powershell Tools",
+    description:
+      "Collection of Automation scripts I created to help with my IT Help Desk Job",
+    image: "images/projects/powershell.webp",
+    url: "https://github.com/TorbenKWIT/Automation-Scripts",
+    tags: ["PowerShell", "Automation", "Help-Desk", "IT"],
+  },
+  {
+    title: "Windows Active Directory Lab",
+    description:
+      "Used Windows Server 2022 and Windows client VM to setup a Domain Controller and Active directory",
+    image: "images/projects/win-server-logo.webp",
+    url: "",
+    tags: ["Windows", "VM", "Windows Server", "Active Directory", "SMB/FileShare"],
+  },
+  {
     title: "IT Fundamentls Storage Mediums Project",
     description:
       "IT Fundamentls Project comparing differnt storage mediums",
@@ -25,6 +41,14 @@ const PROJECTS = [
     tags: ["Python", "Docker", "Gemini", "SQlite", "Discord Bot"],
   },
   {
+    title: "Minecraft Seed Map",
+    description:
+      "Interactive Minecraft Java Edition seed map powered by cubiomes compiled to WebAssembly. Displays biomes and structures across Overworld, Nether, and End with per-structure filters and one-click /tp coordinate copying.",
+    image: "images/projects/seed-map.png",
+    url: "seed-map/dist/index.html",
+    tags: ["TypeScript", "WebAssembly", "C", "Canvas", "Web Workers"],
+  },
+  {
     title: "MBTA-Train-Tracker",
     description:
       "Train tracker that hooks into the MBTA API to get live train information.",
@@ -39,15 +63,7 @@ const PROJECTS = [
     image: "images/projects/project-4.svg",
     url: "https://www.spigotmc.org/resources/chatgpt-in-minecraft.107115/",
     tags: ["Spigot Plugin", "Java", "ChatGPT"],
-  },
-  { 
-    title: "Portfolio Site",
-    description:
-      "This portfolio site that hosts my projects and information about my previous work experience",
-    image: "images/projects/project-4.svg",
-    url: "https://torben.cv",
-    tags: ["HTML", "CSS", "JS", "Web Hosting"],
-  },
+  }
 ];
 
 /* ---------- Rendering (no need to edit below) ---------- */
