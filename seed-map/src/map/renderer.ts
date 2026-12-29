@@ -283,7 +283,14 @@ export class MapRenderer {
 
     for (const marker of markers) {
       const pos = this.camera.worldToScreen(marker.x, marker.z, viewportW, viewportH);
-      drawMarkerBadge(ctx, pos.sx, pos.sy, marker.feature, this.completedKeys.has(marker.key));
+      drawMarkerBadge(
+        ctx,
+        pos.sx,
+        pos.sy,
+        marker.feature,
+        this.completedKeys.has(marker.key),
+        () => this.markDirty(),
+      );
     }
 
     if (this.selectedPin) {
